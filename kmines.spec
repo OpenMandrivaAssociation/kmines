@@ -46,6 +46,7 @@ without blowing up any mines. When a mine is blown up, the game is over.
 %files -f %{name}.lang
 %{_bindir}/kmines
 %{_datadir}/applications/org.kde.kmines.desktop
+%{_datadir}/config.kcfg/kmines.kcfg
 %{_iconsdir}/hicolor/*/apps/kmines.png
 %{_datadir}/kmines
 %{_datadir}/metainfo/*.xml
