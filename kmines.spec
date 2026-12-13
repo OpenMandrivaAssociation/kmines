@@ -33,6 +33,7 @@ BuildRequires:  cmake(KF6XmlGui)
 BuildRequires:  cmake(KF6KIO)
 BuildRequires:  cmake(KF6NotifyConfig)
 BuildRequires:	cmake(KF6Crash)
+BuildRequires:	cmake(KF6IconThemes)
 
 %rename plasma6-kmines
 
